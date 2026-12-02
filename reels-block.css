@@ -1,0 +1,21 @@
+/* ============================================================
+   REELS BLOCKER — Aggressive CSS
+   ============================================================ */
+
+/* Hide any element marked by our script */
+[data-reels-hidden="true"] {
+  display: none !important;
+}
+
+/* Left sidebar Reels */
+div[role="navigation"] a[href*="/reel"],
+div[role="navigation"] a[href*="/reels"] {
+  display: none !important;
+}
+
+/* Instagram Reels */
+nav a[href*="/reels"],
+div[role="tablist"] a[href*="/reels"],
+article:has(a[href*="/reel/"]):not(:has(a[href*="/p/"])) {
+  display: none !important;
+}

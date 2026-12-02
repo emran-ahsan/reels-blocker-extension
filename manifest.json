@@ -1,0 +1,34 @@
+{
+  "manifest_version": 3,
+  "name": "🚫 Reels Blocker – Facebook & Instagram",
+  "version": "1.0.0",
+  "description": "Removes all Reels from Facebook and Instagram feeds, sidebars, and navigation bars.",
+  "permissions": ["scripting", "storage"],
+  "host_permissions": [
+    "https://www.facebook.com/*",
+    "https://www.instagram.com/*",
+    "https://m.facebook.com/*"
+  ],
+  "content_scripts": [
+    {
+      "matches": [
+        "https://www.facebook.com/*",
+        "https://m.facebook.com/*",
+        "https://www.instagram.com/*"
+      ],
+      "js": ["content.js"],
+      "css": ["reels-block.css"],
+      "run_at": "document_start",
+      "all_frames": false
+    }
+  ],
+  "icons": {
+    "16":  "icon16.png",
+    "48":  "icon48.png",
+    "128": "icon128.png"
+  },
+  "action": {
+    "default_title": "Reels Blocker — Active",
+    "default_popup": "popup.html"
+  }
+}
